@@ -7,6 +7,9 @@ compare the predicted and actual values
 
 terminal 1 - serve the local LLM
 llama serve -hf Qwen/Qwen2.5-1.5B-Instruct-GGUF:Q4_K_M
-llama service stop
+
+to stop the service - llama service stop
 
 terminal 2 - run the resume parser python script
+
+python3 main.py
