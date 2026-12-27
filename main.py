@@ -6,7 +6,11 @@ MODEL_PATH="/home/sjduser/myfolder/huggingface models/hub/models--Qwen--Qwen2.5-
 
 LLAMA_URL = "http://localhost:9931/v1/chat/completions"
 
-resume_files = sorted(Path("20resumes").glob("*.txt"))
+RESUMES_DIR = Path("./20resumes/resumetxt")
+resume_files = sorted(
+    RESUMES_DIR.glob("*.txt"),
+    key=lambda file: int(file.stem)
+)
 
 for resume_file in resume_files:
 
