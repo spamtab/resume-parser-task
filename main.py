@@ -12,6 +12,7 @@ resume_files = sorted(
     [f for f in RESUMES_DIR.iterdir() if f.is_file()],
     key=lambda file: int(file.name)
 )
+results = []
 
 for resume_file in resume_files:
 
@@ -54,3 +55,6 @@ for resume_file in resume_files:
     # break
 
     predicted = json.loads(raw_output)
+    predicted["file_name"] = resume_file.name
+
+    results.append(predicted)
