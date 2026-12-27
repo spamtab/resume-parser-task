@@ -1,0 +1,240 @@
+[
+  {
+    "name": "Yuv Singh",
+    "email": "yuvsingh@examplemail.com",
+    "skills": [
+      "ANSYS Fluent",
+      "ANSYS Mechanical (FEA)",
+      "ANSYS Forte",
+      "ICEM CFD",
+      "CHT",
+      "Boundary Layer Meshing",
+      "SolidWorks",
+      "AutoCAD",
+      "GD&T",
+      "Tolerance Stackup",
+      "Detailed Drawings",
+      "BOM",
+      "DFM",
+      "CNC Programming (G/M code)",
+      "Toolpath Optimization",
+      "3D Printing",
+      "Workshop Technology",
+      "Engine Test Bench DAQ",
+      "Transesterification",
+      "ASTM D6751 / IS 15607",
+      "Preventive Maintenance",
+      "Hydraulic Diagnostics"
+    ]
+  },
+  {
+    "name": "Maya Okafor",
+    "email": "maya.okafor@example.com",
+    "skills": [
+      "Python",
+      "Go",
+      "PostgreSQL",
+      "Redis",
+      "Docker",
+      "Kubernetes",
+      "AWS"
+    ]
+  },
+  {
+    "name": "Daniel Reyes",
+    "email": "daniel.reyes@example.com",
+    "skills": [
+      "Patient assessment",
+      "IV therapy",
+      "EHR charting",
+      "BLS",
+      "ACLS",
+      "Spanish"
+    ]
+  },
+  {
+    "name": "Priya Nandakumar",
+    "email": "priya.nandakumar@example.com",
+    "skills": [
+      "SQL",
+      "Python",
+      "Tableau",
+      "Excel",
+      "statistics"
+    ]
+  },
+  {
+    "name": "Marcus Bell",
+    "email": "marcus.bell@example.com",
+    "skills": [
+      "SEO",
+      "paid media",
+      "HubSpot",
+      "copywriting",
+      "analytics"
+    ]
+  },
+  {
+    "name": "Hannah Lindqvist",
+    "email": "hannah.lindqvist@example.com",
+    "skills": [
+      "Differentiated instruction",
+      "classroom management",
+      "Google Classroom"
+    ]
+  },
+  {
+    "name": "Tyrone Washington",
+    "email": "tyrone.washington@example.com",
+    "skills": [
+      "Blueprint reading",
+      "conduit bending",
+      "NEC",
+      "troubleshooting",
+      "OSHA 30"
+    ]
+  },
+  {
+    "name": "Sofia Marchetti",
+    "email": "sofia.marchetti@example.com",
+    "skills": [
+      "Illustrator",
+      "InDesign",
+      "Photoshop",
+      "Figma",
+      "typography"
+    ]
+  },
+  {
+    "name": "Kevin Tran",
+    "email": "kevin.tran@example.com",
+    "skills": [
+      "SolidWorks",
+      "MATLAB",
+      "3D printing",
+      "GD&T"
+    ]
+  },
+  {
+    "name": "Aisha Rahman",
+    "email": "aisha.rahman@example.com",
+    "skills": [
+      "GAAP",
+      "NetSuite",
+      "Excel",
+      "reconciliations",
+      "financial reporting"
+    ]
+  },
+  {
+    "name": "George Papadopoulos",
+    "email": "george.papadopoulos@example.com",
+    "skills": [
+      "Lean Six Sigma",
+      "P&L management",
+      "supply chain",
+      "leadership"
+    ]
+  },
+  {
+    "name": "Elena Vasquez",
+    "email": "elena.vasquez@example.com",
+    "skills": [
+      "Menu design",
+      "inventory",
+      "food safety",
+      "costing"
+    ]
+  },
+  {
+    "name": "Jamal Carter",
+    "email": "jamal.carter@example.com",
+    "skills": [
+      "Windows",
+      "Active Directory",
+      "networking",
+      "CompTIA A+"
+    ]
+  },
+  {
+    "name": "Olivia Brennan",
+    "email": "olivia.brennan@example.com",
+    "skills": [
+      "Legal research",
+      "e-discovery",
+      "e-filing",
+      "drafting"
+    ]
+  },
+  {
+    "name": "Raj Mehta",
+    "email": "raj.mehta@example.com",
+    "skills": [
+      "Roadmapping",
+      "user research",
+      "SQL",
+      "Jira",
+      "Figma"
+    ]
+  },
+  {
+    "name": "Grace Kim",
+    "email": "grace.kim@example.com",
+    "skills": [
+      "Medication therapy management",
+      "compounding",
+      "Korean"
+    ]
+  },
+  {
+    "name": "Lucas Ferreira",
+    "email": "lucas.ferreira@example.com",
+    "skills": [
+      "Class A CDL",
+      "ELD",
+      "load securement",
+      "Portuguese"
+    ]
+  },
+  {
+    "name": "Natalie Brooks",
+    "email": "natalie.brooks@example.com",
+    "skills": [
+      "Recruiting",
+      "HRIS",
+      "benefits",
+      "employee relations"
+    ]
+  },
+  {
+    "name": "Omar Haddad",
+    "email": "omar.haddad@example.com",
+    "skills": [
+      "AutoCAD Civil 3D",
+      "hydraulics",
+      "estimating",
+      "Arabic"
+    ]
+  },
+  {
+    "name": "Chloe Dubois",
+    "email": "chloe.dubois@example.com",
+    "skills": [
+      "Video editing",
+      "Canva",
+      "copywriting",
+      "analytics",
+      "French"
+    ]
+  },
+  {
+    "name": "William Osei",
+    "email": "william.osei@example.com",
+    "skills": [
+      "Financial modeling",
+      "Excel",
+      "SQL",
+      "Power BI"
+    ]
+  }
+]
