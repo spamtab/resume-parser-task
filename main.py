@@ -58,3 +58,10 @@ for resume_file in resume_files:
     predicted["file_name"] = resume_file.name
 
     results.append(predicted)
+
+    output_file = Path("extracted_resumes.json")
+
+    output_file.write_text(
+        json.dumps(results, indent=4, ensure_ascii=False),
+        encoding="utf-8"
+    )
