@@ -8,6 +8,7 @@ MODEL_NAME = "Qwen/Qwen2.5-1.5B-Instruct-GGUF:Q4_K_M"
 LLAMA_URL = "http://localhost:9931/v1/chat/completions"
 
 RESUMES_DIR = Path("./20resumes/resumetxt")
+
 resume_files = sorted(
     [f for f in RESUMES_DIR.iterdir() if f.is_file()],
     key=lambda file: int(file.name)

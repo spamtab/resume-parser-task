@@ -1,0 +1,308 @@
+[
+    {
+        "resume_file": "1",
+        "name_correct": true,
+        "email_correct": true,
+        "correct_skills": [],
+        "missing_skills": [
+            "3d printing",
+            "ansys fluent",
+            "ansys forte",
+            "ansys mechanical (fea)",
+            "astm d6751 / is 15607",
+            "autocad",
+            "bom",
+            "boundary layer meshing",
+            "cht",
+            "cnc programming (g/m code)",
+            "detailed drawings",
+            "dfm",
+            "engine test bench daq",
+            "gd&t",
+            "hydraulic diagnostics",
+            "icem cfd",
+            "preventive maintenance",
+            "solidworks",
+            "tolerance stackup",
+            "toolpath optimization",
+            "transesterification",
+            "workshop technology"
+        ],
+        "extra_skills": [
+            "cae: ansys fluent, ansys mechanical (fea), ansys forte, icem cfd, cht, boundary layer meshing",
+            "design & cad: solidworks, autocad, gd&t, tolerance stackup, detailed drawings, bom, dfm",
+            "manufacturing: cnc programming (g/m code), toolpath optimization, 3d printing, workshop technology",
+            "testing & maintenance: engine test bench daq, transesterification, astm d6751 / is 15607, preventive maintenance, hydraulic diagnostics"
+        ]
+    },
+    {
+        "resume_file": "2",
+        "name_correct": true,
+        "email_correct": true,
+        "correct_skills": [
+            "aws",
+            "docker",
+            "go",
+            "kubernetes",
+            "postgresql",
+            "python",
+            "redis"
+        ],
+        "missing_skills": [],
+        "extra_skills": []
+    },
+    {
+        "resume_file": "3",
+        "name_correct": true,
+        "email_correct": true,
+        "correct_skills": [
+            "acls",
+            "bls",
+            "ehr charting",
+            "iv therapy",
+            "patient assessment",
+            "spanish"
+        ],
+        "missing_skills": [],
+        "extra_skills": []
+    },
+    {
+        "resume_file": "4",
+        "name_correct": true,
+        "email_correct": true,
+        "correct_skills": [
+            "excel",
+            "python",
+            "sql",
+            "statistics",
+            "tableau"
+        ],
+        "missing_skills": [],
+        "extra_skills": []
+    },
+    {
+        "resume_file": "5",
+        "name_correct": true,
+        "email_correct": true,
+        "correct_skills": [
+            "analytics",
+            "copywriting",
+            "hubspot",
+            "paid media",
+            "seo"
+        ],
+        "missing_skills": [],
+        "extra_skills": []
+    },
+    {
+        "resume_file": "6",
+        "name_correct": true,
+        "email_correct": true,
+        "correct_skills": [
+            "classroom management",
+            "differentiated instruction",
+            "google classroom"
+        ],
+        "missing_skills": [],
+        "extra_skills": []
+    },
+    {
+        "resume_file": "7",
+        "name_correct": true,
+        "email_correct": true,
+        "correct_skills": [
+            "blueprint reading",
+            "conduit bending",
+            "nec",
+            "osha 30",
+            "troubleshooting"
+        ],
+        "missing_skills": [],
+        "extra_skills": []
+    },
+    {
+        "resume_file": "8",
+        "name_correct": true,
+        "email_correct": false,
+        "correct_skills": [
+            "figma",
+            "illustrator",
+            "indesign",
+            "photoshop",
+            "typography"
+        ],
+        "missing_skills": [],
+        "extra_skills": []
+    },
+    {
+        "resume_file": "9",
+        "name_correct": true,
+        "email_correct": true,
+        "correct_skills": [
+            "3d printing",
+            "gd&t",
+            "matlab",
+            "solidworks"
+        ],
+        "missing_skills": [],
+        "extra_skills": []
+    },
+    {
+        "resume_file": "10",
+        "name_correct": true,
+        "email_correct": true,
+        "correct_skills": [
+            "excel",
+            "financial reporting",
+            "gaap",
+            "netsuite",
+            "reconciliations"
+        ],
+        "missing_skills": [],
+        "extra_skills": []
+    },
+    {
+        "resume_file": "11",
+        "name_correct": true,
+        "email_correct": true,
+        "correct_skills": [
+            "leadership",
+            "lean six sigma",
+            "p&l management",
+            "supply chain"
+        ],
+        "missing_skills": [],
+        "extra_skills": []
+    },
+    {
+        "resume_file": "12",
+        "name_correct": true,
+        "email_correct": true,
+        "correct_skills": [
+            "costing",
+            "food safety",
+            "inventory",
+            "menu design"
+        ],
+        "missing_skills": [],
+        "extra_skills": []
+    },
+    {
+        "resume_file": "13",
+        "name_correct": true,
+        "email_correct": true,
+        "correct_skills": [
+            "active directory",
+            "comptia a+",
+            "networking",
+            "windows"
+        ],
+        "missing_skills": [],
+        "extra_skills": []
+    },
+    {
+        "resume_file": "14",
+        "name_correct": true,
+        "email_correct": true,
+        "correct_skills": [
+            "drafting",
+            "e-discovery",
+            "e-filing",
+            "legal research"
+        ],
+        "missing_skills": [],
+        "extra_skills": []
+    },
+    {
+        "resume_file": "15",
+        "name_correct": true,
+        "email_correct": true,
+        "correct_skills": [
+            "figma",
+            "jira",
+            "roadmapping",
+            "sql",
+            "user research"
+        ],
+        "missing_skills": [],
+        "extra_skills": []
+    },
+    {
+        "resume_file": "16",
+        "name_correct": true,
+        "email_correct": true,
+        "correct_skills": [
+            "compounding",
+            "korean",
+            "medication therapy management"
+        ],
+        "missing_skills": [],
+        "extra_skills": []
+    },
+    {
+        "resume_file": "17",
+        "name_correct": true,
+        "email_correct": true,
+        "correct_skills": [
+            "class a cdl",
+            "eld",
+            "load securement",
+            "portuguese"
+        ],
+        "missing_skills": [],
+        "extra_skills": []
+    },
+    {
+        "resume_file": "18",
+        "name_correct": true,
+        "email_correct": true,
+        "correct_skills": [
+            "benefits",
+            "employee relations",
+            "hris",
+            "recruiting"
+        ],
+        "missing_skills": [],
+        "extra_skills": []
+    },
+    {
+        "resume_file": "19",
+        "name_correct": true,
+        "email_correct": true,
+        "correct_skills": [
+            "arabic",
+            "autocad civil 3d",
+            "estimating",
+            "hydraulics"
+        ],
+        "missing_skills": [],
+        "extra_skills": []
+    },
+    {
+        "resume_file": "20",
+        "name_correct": true,
+        "email_correct": true,
+        "correct_skills": [
+            "analytics",
+            "canva",
+            "copywriting",
+            "french",
+            "video editing"
+        ],
+        "missing_skills": [],
+        "extra_skills": []
+    },
+    {
+        "resume_file": "21",
+        "name_correct": true,
+        "email_correct": true,
+        "correct_skills": [
+            "excel",
+            "financial modeling",
+            "power bi",
+            "sql"
+        ],
+        "missing_skills": [],
+        "extra_skills": []
+    }
+]
