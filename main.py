@@ -45,9 +45,25 @@ for resume_file in resume_files:
         timeout=180
     )
 
+    # result = response.json()
+    # raw_output = result["choices"][0]["message"]["content"]
+
+    # print("Raw LLM response:", raw_output, flush=True)
+
+    print("HTTP status:", response.status_code)
+    print("Full server response:", response.text)
+
     result = response.json()
+
+    if "choices" not in result:
+        print("The server did not return a completion.")
+        print("Response details:", result)
+        exit()
+
     raw_output = result["choices"][0]["message"]["content"]
 
-    print("Raw LLM response:", raw_output, flush=True)
+    print("Raw LLM response:", raw_output)
+
+    break
 
     # predicted = json.loads(raw_output)
