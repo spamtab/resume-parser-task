@@ -19,12 +19,13 @@ for resume_file in resume_files:
     resume_text = resume_file.read_text(encoding="utf-8")
 
     prompt = f"""
-    Extract the name, email, and skills from this resume.
+    Extract the name, email, total years of experience, and skills from this resume.
     Return only valid JSON in this format:
 
     {{
         "name": "Full name",
         "email": "email address",
+        "total_years_experience": (calculated total years of experience as a number),
         "skills": ["skill1", "skill2"]
     }}
 
@@ -50,18 +51,33 @@ for resume_file in resume_files:
 
     raw_output = result["choices"][0]["message"]["content"]
 
-    # print("Raw LLM response:", raw_output)
+    raw_output = raw_output.strip()
 
-    # break
+    if raw_output.startswith("```"):
+        raw_output = raw_output.split("\n", 1)[1]
 
-    predicted = json.loads(raw_output)
-    predicted["file_name"] = resume_file.name
+    if raw_output.endswith("```"):
+        raw_output = raw_output[:-3]
 
-    results.append(predicted)
+    raw_output = raw_output.strip()
+
+    try:
+        predicted = json.loads(raw_output)
+        
+        predicted["resume_file"] = resume_file.name
+
+        results.append(predicted)
+
+        print(f"Processed: {resume_file.name}")
+
+    except json.JSONDecodeError as e:
+        print(f"Invalid JSON in resume: {resume_file.name}")
+        print("Error:", e)
 
     output_file = Path("extracted_resumes.json")
-
     output_file.write_text(
         json.dumps(results, indent=4, ensure_ascii=False),
         encoding="utf-8"
     )
+
+    continue

@@ -1,0 +1,264 @@
+[
+    {
+        "name": "Yuv Singh",
+        "email": "yuvsingh@examplemail.com",
+        "total_years_experience": 2,
+        "skills": [
+            "CAE: ANSYS Fluent, ANSYS Mechanical (FEA), ANSYS Forte, ICEM CFD, CHT, Boundary Layer Meshing",
+            "Design & CAD: SolidWorks, AutoCAD, GD&T, Tolerance Stackup, Detailed Drawings, BOM, DFM",
+            "Manufacturing: CNC Programming (G/M code), Toolpath Optimization, 3D Printing, Workshop Technology",
+            "Testing & Maintenance: Engine Test Bench DAQ, Transesterification, ASTM D6751 / IS 15607, Preventive Maintenance, Hydraulic Diagnostics"
+        ],
+        "resume_file": "1"
+    },
+    {
+        "name": "MAYA OKAFOR",
+        "email": "maya.okafor@example.com",
+        "total_years_experience": 5,
+        "skills": [
+            "Python",
+            "Go",
+            "PostgreSQL",
+            "Redis",
+            "Docker",
+            "Kubernetes",
+            "AWS"
+        ],
+        "resume_file": "2"
+    },
+    {
+        "name": "DANIEL REYES",
+        "email": "daniel.reyes@example.com",
+        "total_years_experience": 7,
+        "skills": [
+            "Patient assessment",
+            "IV therapy",
+            "EHR charting",
+            "BLS",
+            "ACLS",
+            "Spanish"
+        ],
+        "resume_file": "3"
+    },
+    {
+        "name": "PRIYA NANDAKUMAR",
+        "email": "priya.nandakumar@example.com",
+        "total_years_experience": 3,
+        "skills": [
+            "SQL",
+            "Python",
+            "Tableau",
+            "Excel",
+            "statistics"
+        ],
+        "resume_file": "4"
+    },
+    {
+        "name": "MARCUS BELL",
+        "email": "marcus.bell@example.com",
+        "total_years_experience": 9,
+        "skills": [
+            "SEO",
+            "paid media",
+            "HubSpot",
+            "copywriting",
+            "analytics"
+        ],
+        "resume_file": "5"
+    },
+    {
+        "name": "Hannah Lindqvist",
+        "email": "hannah.lindqvist@example.com",
+        "total_years_experience": 6,
+        "skills": [
+            "differentiated instruction",
+            "classroom management",
+            "Google Classroom"
+        ],
+        "resume_file": "6"
+    },
+    {
+        "name": "TYRONE WASHINGTON",
+        "email": "tyrone.washington@example.com",
+        "total_years_experience": 5,
+        "skills": [
+            "Blueprint reading",
+            "conduit bending",
+            "NEC",
+            "troubleshooting",
+            "OSHA 30"
+        ],
+        "resume_file": "7"
+    },
+    {
+        "name": "SOFIA MARCHETTI",
+        "email": "sofa.marchetti@example.com",
+        "total_years_experience": 4,
+        "skills": [
+            "Illustrator",
+            "InDesign",
+            "Photoshop",
+            "Figma",
+            "typography"
+        ],
+        "resume_file": "8"
+    },
+    {
+        "name": "KEVIN TRAN",
+        "email": "kevin.tran@example.com",
+        "total_years_experience": 2,
+        "skills": [
+            "SolidWorks",
+            "MATLAB",
+            "3D printing",
+            "GD&T"
+        ],
+        "resume_file": "9"
+    },
+    {
+        "name": "AISHA RAHMAN",
+        "email": "aisha.rahman@example.com",
+        "total_years_experience": 8,
+        "skills": [
+            "GAAP",
+            "NetSuite",
+            "Excel",
+            "reconciliations",
+            "financial reporting"
+        ],
+        "resume_file": "10"
+    },
+    {
+        "name": "GEORGE PAPADOPOULOS",
+        "email": "george.papadopoulos@example.com",
+        "total_years_experience": 15,
+        "skills": [
+            "Lean Six Sigma",
+            "P&L management",
+            "supply chain",
+            "leadership"
+        ],
+        "resume_file": "11"
+    },
+    {
+        "name": "ELENA VASQUEZ",
+        "email": "elena.vasquez@example.com",
+        "total_years_experience": 11,
+        "skills": [
+            "Menu design",
+            "Inventory",
+            "Food safety",
+            "Costing"
+        ],
+        "resume_file": "12"
+    },
+    {
+        "name": "JAMAL CARTER",
+        "email": "jamal.carter@example.com",
+        "total_years_experience": 3,
+        "skills": [
+            "Windows",
+            "Active Directory",
+            "networking",
+            "CompTIA A+"
+        ],
+        "resume_file": "13"
+    },
+    {
+        "name": "OLIVIA BRENNAN",
+        "email": "olivia.brennan@example.com",
+        "total_years_experience": 6,
+        "skills": [
+            "Legal research",
+            "e-discovery",
+            "e-filing",
+            "drafting"
+        ],
+        "resume_file": "14"
+    },
+    {
+        "name": "RAJ MEHTA",
+        "email": "raj.mehta@example.com",
+        "total_years_experience": 7,
+        "skills": [
+            "roadmapping",
+            "user research",
+            "SQL",
+            "Jira",
+            "Figma"
+        ],
+        "resume_file": "15"
+    },
+    {
+        "name": "GRACE KIM",
+        "email": "grace.kim@example.com",
+        "total_years_experience": 5,
+        "skills": [
+            "Medication therapy management",
+            "compounding",
+            "Korean"
+        ],
+        "resume_file": "16"
+    },
+    {
+        "name": "LUCAS FERREIRA",
+        "email": "lucas.ferreira@example.com",
+        "total_years_experience": 10,
+        "skills": [
+            "Class A CDL",
+            "ELD",
+            "load securement",
+            "Portuguese"
+        ],
+        "resume_file": "17"
+    },
+    {
+        "name": "NATALIE BROOKS",
+        "email": "natalie.brooks@example.com",
+        "total_years_experience": 4,
+        "skills": [
+            "Recruiting",
+            "HRIS",
+            "benefits",
+            "employee relations"
+        ],
+        "resume_file": "18"
+    },
+    {
+        "name": "OMAR HADDAD",
+        "email": "omar.haddad@example.com",
+        "total_years_experience": 8,
+        "skills": [
+            "AutoCAD Civil 3D",
+            "hydraulics",
+            "estimating",
+            "Arabic"
+        ],
+        "resume_file": "19"
+    },
+    {
+        "name": "CHLOE DUBOIS",
+        "email": "chloe.dubois@example.com",
+        "total_years_experience": 2,
+        "skills": [
+            "video editing",
+            "Canva",
+            "copywriting",
+            "analytics",
+            "French"
+        ],
+        "resume_file": "20"
+    },
+    {
+        "name": "William Osei",
+        "email": "william.osei@example.com",
+        "total_years_experience": 5,
+        "skills": [
+            "Financial modeling",
+            "Excel",
+            "SQL",
+            "Power BI"
+        ],
+        "resume_file": "21"
+    }
+]
